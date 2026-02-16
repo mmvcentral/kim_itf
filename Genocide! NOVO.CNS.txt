@@ -1,0 +1,218 @@
+[Statedef 991030]
+type    = S
+movetype= A
+physics = S
+juggle  = 5
+velset = 0,0
+ctrl = 0
+anim = 991030
+poweradd = 100
+sprpriority = 2
+
+[STate 991030]
+type=varadd
+trigger1=Animelem=12
+var(33)=1
+
+[STate 991030]
+type=ChangeAnim
+trigger1=Time=0
+trigger1=enemy,stateno=1155
+value=991035
+
+[State 1000, 1]
+type = NotHitBy
+trigger1 = animelem=5,<=0
+value = SCA
+time = 1
+
+[State 1000]
+type=PosAdd
+trigger1=Time=0
+x=15
+
+[State 1000]
+type=PosAdd
+trigger1=Time=0
+trigger1=enemy,stateno=1155
+x=20
+
+[State 999,99]
+type=PlaySnd
+trigger1=Animelem=2
+value=0,30
+channel=0
+
+[State 999,99]
+type=PlaySnd
+trigger1=Animelem=6
+trigger2=Animelem=10
+value=1,27
+channel=1
+
+[STate 0]
+type = Explod
+trigger1 = animelem=6
+anim = 991011
+id = 991011
+sprpriority = 3
+pos = 0,0
+postype = p1
+ignorehitpause = 1
+ownpal = 1
+bindtime=-1
+
+[STate 0]
+type = Explod
+trigger1 = animelem=10
+anim = 991012
+id = 991012
+sprpriority = 3
+pos = 0,0
+postype = p1
+ignorehitpause = 1
+ownpal = 1
+bindtime=-1
+
+[State 200, 1]
+type = HitDef
+trigger1 = enemy,stateno != 1155
+trigger1 = AnimElem =6
+attr = S, SA
+damage = 80,1
+getpower=50,10
+animtype = hard
+guardflag = MA
+hitflag = MAF
+priority = 6, Hit
+pausetime = 12,12
+guard.pausetime = 12,12
+sparkno = S2003
+guard.sparkno=S2007
+sparkxy = -10, -50
+hitsound = s1,32
+guardsound = s1,15
+ground.type = High
+ground.slidetime = 12
+ground.hittime  = 15
+ground.velocity = 1,-7
+airguard.velocity = -.9,-3
+air.type = High
+air.velocity = -1.4,-5
+air.hittime = 20
+fall.recover = 0
+
+[State 200, 1]
+type = HitDef
+trigger1=enemy,statetype=A
+trigger1 = AnimElem =7
+attr = S, SA
+damage = 100,1
+getpower=50,10
+animtype = hard
+guardflag = MA
+hitflag = MAF
+priority = 6, Hit
+pausetime = 11,12
+guard.pausetime = 12,12
+sparkno = S2003
+guard.sparkno=S2007
+sparkxy = -10, -50
+hitsound = s1,32
+guardsound = s1,15
+ground.type = High
+ground.slidetime = 15
+ground.hittime  = 20
+ground.velocity = 0,-6
+airguard.velocity = -.9,-3
+air.type = High
+air.velocity = -1.0,-6
+air.hittime = 20
+p2facing=1
+p2stateno=1046
+fall.recover = 0
+
+[State 200, 1]
+type = HitDef
+trigger1 = enemy,stateno != 1155
+trigger1=enemy,statetype!=A
+trigger1 = AnimElem =7
+attr = S, SA
+damage = 100,1
+getpower=50,10
+animtype = hard
+guardflag = MA
+hitflag = MAF
+priority = 6, Hit
+pausetime = 11,12
+guard.pausetime = 12,12
+sparkno = S2003
+guard.sparkno=S2007
+sparkxy = -10, -50
+hitsound = s1,32
+guardsound = s1,15
+ground.type = High
+ground.slidetime = 15
+ground.hittime  = 20
+ground.velocity = 1,-6
+airguard.velocity = -3.9,-3
+air.type = High
+air.velocity = -.4,-6
+air.hittime = 20
+fall.recover = 0
+
+[State 200, 1]
+type = HitDef
+trigger1 = AnimElem =11
+attr = A, SA
+damage = 80/(hitcount+1),1
+getpower=100,20
+animtype = heavy
+guardflag = MA
+hitflag = MAF
+priority = 6, Hit
+pausetime = 22,22
+guard.pausetime = 22,22
+sparkno = S2003
+guard.sparkno=S2007
+sparkxy = -10, -70
+hitsound = s1,32
+guardsound = s1,15
+ground.type = High
+ground.slidetime = 20
+ground.hittime  = 30
+ground.velocity = -2,-10
+airguard.velocity = -4.9,-4
+air.type = High
+air.velocity = -3.4,-8
+air.hittime = 20
+fall=1
+fall.recover = 0
+envshake.ampl=7
+envshake.time=10
+p2facing=1
+p2stateno=1045
+guard.velocity = -9*1.3
+airguard.velocity = -5*1.3
+ground.cornerpush.veloff = -12*1.3
+guard.cornerpush.veloff = -12*1.3
+
+[STate 1000]
+type=VelSet
+trigger1=Animelem=6
+y=-6
+
+[STate 1000]
+type=Veladd
+trigger1=Animelem=6,>=0
+y=.4
+
+[STate 1010]
+type=StatetypeSet
+trigger1=Animelem=6
+value=A
+
+[State 991030, 7]
+type = ChangeState
+trigger1 = pos Y>=0&&vel Y>0
+value = 991025

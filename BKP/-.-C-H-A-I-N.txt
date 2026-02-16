@@ -1,0 +1,141 @@
+
+
+;*--------------------------------------------------------------------------------------*
+;*                              Edited by ...Mugen ITF!                                 *
+;*                      - Dolio Circular rosto perna de tras -                          *
+;*--------------------------------------------------------------------------------------*
+[Statedef 220]
+type = S
+movetype = A
+physics = S
+anim = 220
+juggle = 10
+poweradd = 20
+velset = 0
+ctrl = 0
+
+[State 220, 1]
+type = PlaySnd
+trigger1 = AnimElem = 6
+value = 4,0
+
+[State 220, 1]
+type = PlaySnd
+trigger1 = AnimElem = 6
+value = 400,1
+
+;--- aqui, caso aperte o botão mais uma vez durante o primeiro movimento, 
+;--- ele irá aplicar o furyo classico.
+
+[State 220, var]
+type = Varset
+trigger1 = time = 0
+var(14) = 0
+
+[State 220, var]
+type = Varset
+trigger1 = time >= 1
+trigger1 = command = "c"
+var(14) = 1
+
+
+[State 220, 3]
+type = ChangeState
+trigger1 = AnimTime = 0
+trigger1 = var(14) = 1
+value = 2221
+;*--------------------------------------------------------------------------------------*
+;*                              Edited by ...Mugen ITF!                                 *
+;*                         - Não completou com FURYO CLASSICO  -                        *
+;*--------------------------------------------------------------------------------------*
+[State 220, 3]
+type = ChangeState
+trigger1 = AnimTime = 0
+trigger1 = var(14) = 0
+value = 22202
+
+[Statedef 2220]
+type = S
+physics = S
+anim = 2220
+poweradd = 20
+juggle = 10
+velset = 0
+ctrl = 0
+
+[State 220, 3]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+;*--------------------------------------------------------------------------------------*
+;*                              Edited by ...Mugen ITF!                                 *
+;*                     - Deu o segundo golpe - FURYO CLASSICO                           *
+;*                             - Mudou para Animação 2221 -                             *
+;*--------------------------------------------------------------------------------------*
+[Statedef 2221]
+type = S
+movetype = A
+physics = S
+anim = 2221
+poweradd = 20
+juggle = 10
+velset = 0
+ctrl = 0
+
+[State 230, pos]
+type = PosAdd
+trigger1 = animelem = 1
+trigger2 = animelem = 2
+trigger3 = animelem = 3
+trigger4 = animelem = 4
+trigger5 = animelem = 5
+trigger6  = animelem = 6
+trigger7  = animelem = 7
+;trigger8  = animelem = 8
+;trigger9  = animelem = 9
+x = 15
+
+[State 230, pos]
+type = PosAdd
+trigger1 = animelem = 3
+x = 2
+
+[State 220, 1]
+type = PlaySnd
+trigger1 = AnimElem = 3
+value = 4,1
+
+
+[State 220, 2]
+type = HitDef
+triggerall = AnimElem = 7
+trigger1 = var(21) >= 1
+trigger2 = P2Stateno != [5020,5040]
+trigger2 = P2Stateno != [154,155]
+trigger2 = var(21) = 0
+attr = S, NA
+damage = 40
+animtype = hard
+hitflag = MAF
+guardflag = MA
+sparkno = S7003
+guard.sparkno = S7011
+sparkxy = -25,-80
+hitsound = S5,3
+guardsound = S6,0
+pausetime = 13,16
+ground.hittime = 17
+ground.type = high
+ground.slidetime = 17
+ground.velocity = -15.3
+air.velocity = -3,-6
+yaccel = .5
+air.cornerpush.veloff = 0
+
+[State 220, 4]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+

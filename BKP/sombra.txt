@@ -1,0 +1,14 @@
+[State 992030, Super B]
+type = AfterImage
+trigger1 = AnimElem = 1
+time = 50 ; 80
+timegap = 1
+framegap = 2 
+palbright = 0,0,0
+paladd = 0,0,10
+trans = add1
+
+[State 992030, Super C]
+type = AfterImageTime
+trigger1 = AnimElemTime(1) >= 0
+time = 2

@@ -1,0 +1,49 @@
+; Definition file for Iron Kim Kaph Hwan
+; Contains all the filenames needed for the character
+
+; Player information
+[Info]
+name = "Kim Kaphwan"
+displayname = "Kim_ITF"
+versiondate = 23,04,2004 ;Started
+mugenversion = 04,01,2001
+author = "David Demianoff" ; moves update by "Mugen ITF" 
+pal.defaults = 1,7,2,8,3,9,4,10,5,11,6,12
+
+; Files for the player
+[Files]
+cmd      = coding/kim.cmd	;Other config
+cns      = coding/kim.cns	;Constants
+st       = coding/kim.cns	;States
+st1      = coding/attacks.cns	;States
+st2      = coding/specials.cns	;States
+st3      = coding/hypers.cns	;States
+st4      = coding/misc.cns	;States
+stcommon = coding/common1.cns	;Common states
+sprite   = files/kim.sff	;Sprite
+anim     = coding/kim.air	;Animation
+sound    = files/kim.snd	;Sound
+;sound    = files/kim_korea.snd	;Alternate Sound file
+
+pal1     = pal/kim_normal.act	    ; Normal palette - perfeita
+pal2     = pal/kim_azesc_branco.act ; azul escuro e branco - perfeita
+pal3     = pal/kim_preta_branca.act ; preta e branca - perfeita
+
+pal4    = pal/kim_xib.act     ; 
+pal5    = pal/kim_xic.act     ; 
+pal6    = pal/kim_xid.act     ; 
+
+; Deixei apenas 3 paletas pois as demais ficam com bug nos dentes (deixando pretos)
+;pal2     = pal/kim_2k2b.act	; preta e vermelha - dentes pretos
+;pal3     = pal/kim_2k2c.act    ; vermelha e preta - dentes pretos
+;pal4     = pal/kim_2k2d.act    ; branca e verde - dentes pretos
+;pal5     = pal/kim5.act        ; preta e amarela - dentes pretos
+;pal6     = pal/kim6.act        ; azul claro e verda - dentes pretos
+;pal7     = pal/kim7.act        ; marfin e vermelho - dentes pretos
+;pal8     = pal/kim8.act        ; vermelho e amarelo - dentes pretos
+;pal9     = pal/kim9.act        ; azul escuro e vermelho - dentes pretos
+pal12    = pal/kim_xid.act     ; normal (?) perfeita
+
+; Arcade mode
+;[Arcade]
+;ending.storyboard = clara_end.def

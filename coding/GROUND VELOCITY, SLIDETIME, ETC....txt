@@ -1,0 +1,2 @@
+ground.velocity - x,y - o qto o adversário se afasta após o impacto (x horiz., y vert.)
+ground.slidetime - o qto VOCÊ se afasta após o impacto

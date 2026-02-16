@@ -1,0 +1,28 @@
+Soco normal
+fraco     medio     forte
+---------------------------
+jeb       direto    cruzado
+
+
+Soco de perto
+fraco     medio     forte
+-------------------------
+jeb orl   ganchoD   2ganchos(pode emendar com cruzado)
+
+
+Soco abaixado
+fraco     medio     forte
+-------------------------
+OLD       
+
+Soco pulando
+fraco     medio     forte
+-------------------------
+
+
+SEQUENCIA
+job rosto, direto, gancho, gancho, cruzado
+
+JEB ROSTO, JEB ABDOMEN, DIRETO BEM ALTO, cruzado
+
+

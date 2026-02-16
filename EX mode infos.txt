@@ -1,0 +1,111 @@
+KIM KAPH HWAN
+By CCIRocky
+
+
+EX mode info
+
+To switch ON the EX mode, you can press START during his taunt, or during his intro.
+You might switch it ON everytime you want to have it in each fights (not rounds)
+
+======================================================
+
+  It used to be only a stand-change shit, but after random boring moments it became
+a mode swap.
+  You got the normal mode with the KOF96 stand animation and you got the EX mode, the
+one with the KOFXI stand animation.
+  Well, the movelist doesn't really change, so don't wait for a HOU OU HITEN KYAKU DM
+move, but the moves themselve will have changes. Here is the list of the changes:
+
+
+Kick throw *NEW*:
+
+Does the classic throw (instead of KOF XI throw).
+
+
+Basic Weak kicks *NEW*:
+
+Does the old versions.
+
+
+Basic far Strong punch *NEW*:
+
+Does the KOF95 version.
+
+
+Basic far Strong Kick *NEW*:
+
+Does the Real Bout 2 version.
+
+
+Basic Crouching Strong punch *NEW*:
+
+KOF97/98 style.
+
+
+Basic Crouching strong kick *NEW*:
+
+Classic version.
+
+
+Hien Zan:
+
+Using the Kof2k2 graphics, I'm making the "old" version of it. The only thing that it
+keeps the velocities I have implemented in the "RB-style" version.
+This move still has the same follow-up.
+
+
+Kusajin:
+
+No change except no more follow up.
+
+
+Sanren geki:
+
+The A version still finish with the same Nelio Chagi move, but not it's like in KOF98,
+that means the opponent falls on the ground on the 2nd hit.
+The C version is like in KOF98, it's a Kusajin-like move (single hit).
+The 2K2 new follow up 's finish move is also different, it's the one from the KOF99 's
+Fwd + A.
+
+
+Hishou kyaku:
+
+Old/2K2 style now.... no more follow up.
+
+
+Haki kyaku:
+
+Still using Dong Hwan 's style, it works like Kof2K1, the B version has the Double De
+Chagi follow up (DPF + Punch) while the D version knocks the opponent down.
+
+
+Ryusei Kyaku *NEW*:
+
+Now he does it a bit like Kim Dong Hwan.
+
+
+Hou ou Tenbu Kyaku:
+
+The anim uses now classic kicks instead of the RB Hien Zan.
+Looks odd, but it's from the KOF96 debug viewer.
+
+
+Hou ou Kyaku:
+
+Old/2K2 HSDM style.
+
+
+Zero Hou ou kyaku:
+
+2K3 LDM style.
+
+
+Shin Hou ou kyaku *NEW*:
+
+Does multiple classic Hien Zan instead of a Kuusajin and a RB Hien Zan.
+
+
+
+
+That's it.
+Hangetsu Zan doesn't have an EX version.

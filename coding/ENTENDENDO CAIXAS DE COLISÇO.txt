@@ -1,0 +1,34 @@
+
+;-------HIT                
+Clsn1: 1
+              A,  B , C,  D
+ Clsn1[0] =  32,-88 ,50,-57
+
+                                                                   
+                                     ( B )                         
+                                    EIXO "Y"                       
+                                     TOPO                          
+                                       |                           
+                                       |                           
+                                       V                           
+                                ----------------                   
+                   ( A )       |     caixa      |        ( C )     
+                 EIXO "X" ---->|       de       |<---- EIXO "X"    
+                Linha ESQ      |    colisão     |      Linha DIR.  
+                                ----------------                   
+                                       ^                           
+                                       |                           
+                                       |                           
+                                     ( D )                         
+                                    EIXO "Y"                       
+                                     BASE                          
+
+
+
+
+
+EIXO "X" ->  NUMERO POSITIVO, LINHA ANDA PARA DIREITA
+             NUMERO NEGATIVO, LINHA ANDA PARA ESQUERDA 
+
+EIXO "Y" ->  NUMERO POSITIVO, LINHA ANDA PARA CIMA
+             NUMERO POSITIVO, LINHA ANDA PARA BAIXO

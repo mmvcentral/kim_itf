@@ -1,0 +1,111 @@
+;---------------------------------------------------------------------------
+;-------------------------------------------teleporte ------frente----------
+;---------------------------------------------------------------------------
+
+[Statedef 8888]
+type    = S
+physics = S
+anim = 8888
+ctrl = 0
+sprpriority = 1
+
+[State 1]
+type = AssertSpecial
+trigger1 = prevstateno = 191
+flag = Intro
+
+[State 0]
+type = ctrlset
+trigger1 = var(40)!= 0
+trigger1 = prevstateno = 191
+value = 0
+
+
+[State 0];-------------------com isso ele nao pode ser atingido durante o movimento de teleporte.
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+
+[State 0]
+type = playsnd
+trigger1 = time = 4
+value = 111,0
+
+[State 0]
+type = MakeDust
+trigger1 = Time >= 27
+pos = -10,-2
+spacing = 3
+
+[State 0]
+type = Turn
+trigger1 = P2Stateno = [154,155]
+
+;===================começa a se mover pra frente ======================
+[State v]
+type = varset
+trigger1 = animelem = 14 >= 0
+trigger1 = animelem = 14,< 35
+Fv = 37
+value =  120 * facing
+ctrl = 0
+
+[State v]
+type = varset
+trigger1 = animelem = 14, >=32
+trigger1 = time < 52
+Fv = 37
+value = (52 - time)*facing
+
+[State 1];--------------o tamanho da " *(54 - time)" esse numero, qto maior, mais ele se desloca inicialmente.
+type = Velset
+trigger1 = animelem = 14,>= 1
+trigger1 = animelem = 14,< 35
+x = const(velocity.run.fwd.x)/30 * (90 - time)
+
+[State 1];--------------se a x=const daqui for menor, ele da um pequeno recuo ao terminar o teleporte. 
+type = Velset
+trigger1 = animelem = 14,> 20
+trigger1 = animelem = 14,< 50
+x = const(velocity.run.fwd.x)/30 * (60 - time)
+
+[State 1]
+type = Velset
+trigger1 = animtime = 0
+x = 0
+
+[State 2]
+type = AssertSpecial
+trigger1 = 1
+flag = NoWalk
+flag2 = NoAutoTurn
+
+[State 0]
+type = AfterImage
+trigger1 = animelem = 14
+Time = 22
+length = 35
+PalBright   =   0,  0,  0
+PalContrast = 255,255,255
+;PalAdd=   0,0,0
+;PalMul=  0,0,1
+
+[State 0];---------------------com isso, o teleporte atravessa o adversario.
+type = PlayerPush
+trigger1 = 1
+value = 0
+
+[State 0]
+type = ChangeState
+trigger1 = animtime = 0
+trigger1 = prevstateno = 191
+value = 192
+
+[State 0]
+type = ChangeState
+trigger1 = animtime = 0
+value = 0
+ctrl = 1
+

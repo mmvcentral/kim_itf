@@ -1,0 +1,16 @@
+[State explod];Sangue
+type = Explod
+trigger1 = movehit && P2statetype = S 
+trigger2 = movehit && P2statetype = C
+anim = 7300
+sprpriority = 4
+postype = p2
+facing = -1
+bindtime = 1
+supermove = 0
+under = 0
+pos = 0,-95
+trans = addalpha
+alpha = 256,60
+persistent = 0
+ignorehitpause = 1

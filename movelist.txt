@@ -1,0 +1,134 @@
+CC Iron KIM KAPH HWAN
+By David Demianoff aka Ironmugen
+
+MOVELIST:
+========
+
+
+Basic movements:
+---------------
+
+X = Weak punch
+Y = strong punch
+A = weak kick
+B = strong kick
+
+A+X (C) = Roll forward (hold back to roll back)
+B+Y (Z) = Knock down attack
+
+Start = Taunt (press taunt again for EX mode)
+
+(Close) Forward/Back + Y = Kubikime Otoshi
+(Close) Forward/Back + B = Sakkyaku Nage
+
+Custom combos:
+-------------
+
+(far) Sk, Sk
+
+Wp, Wp, DB + Spunch
+
+Wp, Wp, Wk, Sk
+
+
+Special attacks:
+---------------
+
+Forward + A = Nelio Chagi
+
+Overhead attack.
+Now it's fully cancelable into any specials/hypers and pretty fast.
+
+
+Forward + X = Dora Yup Chagi
+
+Can be canceled into any air specials/hyper.
+
+
+Deadly attacks:
+--------------
+
+Hold D, then U + A/B = Hien Zan
+
+An anti air move.
+This version is pretty like the RB one.
+
+
+QCB + A/B = Hangetsu Zan
+
+.
+
+
+(jump) QCF + A/B = Hishou Kyaku
+
+Overhead move.
+As a follow up: if the move conects, hold down and press kick (hits low)
+
+
+Hold Bk, then Fwd + A/B = Ryu Sei kyaku
+
+The slice hits low.
+The axe kicks is an overhead.
+
+
+DPF + X/Y = Kusajin
+
+In the X version Kim does 2 spining kicks.
+In the Y version, he does 3.
+
+
+D, D + A/B = Haki Kyaku
+
+Hits low.
+Cancelable into Hou ou kyaku.
+
+
+QCB + X/Y = Sanren Geki
+
+Do it three times for the full combos.
+The finish will depend on the button you use for the 1st attack.
+The finish of the X button is an overhead attack.
+In the finish of the Y button, Kim does 2 spining kicks (Double De Chagi).
+Instead of doing it three times, you can follow with UF + Kick then D + Kick
+
+
+Down + Kick = Tensou zan
+
+It's the follow up of the strong Hien zan and Kusajin.
+
+
+
+Desperation moves:
+-----------------
+
+QCB, HCF + A/B = Hou-ou Kyaku
+
+Can be done in air.
+Requires one power bar
+
+
+QCF, HCB + A/B = Hou-ou Tenbu Kyaku
+
+Must be done in air.
+Requires one power bar
+
+
+Super Desperation moves:
+-----------------------
+
+
+QCB, HCF + A+B = Kuuchuu Hou-ou Kyaku
+
+Can be done in air.
+Requires two power bar
+
+
+Hyper Desperation moves:
+-----------------------
+
+
+QCF, HCB + B+Y = Shin Hou ou kyaku
+
+Can be done in air.
+Requires three power bars
+Unguardable.
